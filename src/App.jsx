@@ -57,7 +57,10 @@ function App() {
   }
 
   useEffect(() => {
-    api('/auth/me').then((me) => { setUser(me); return refresh() })
+    api('/auth/me').then((me) => {
+      if (me?.username) { setUser(me); return refresh() }
+      setUser(null)
+    })
       .catch(() => setUser(null)).finally(() => setLoading(false))
   }, [])
 
