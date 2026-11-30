@@ -67,6 +67,9 @@ button.category-card.selected{background:#e7f4ed;border-color:#168454;box-shadow
 .category-products-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
 .category-products-head h3{margin:0 0 4px;font:700 17px Manrope,Arial;color:#203128}
 .category-products-head p{margin:0;font-size:13px}
+.category-hint{margin:-10px 0 16px;font-size:13px}
+.image-upload input[type=file]{display:block;width:100%;margin-top:7px;padding:10px}
+.image-upload small{display:block;color:#76847d;margin-top:6px;font-weight:400}
 .product-image{width:36px;height:36px;flex:0 0 36px;display:inline-grid;place-items:center;overflow:hidden;border:1px solid #edf0ed;border-radius:7px;background:#f4f7f5}
 .product-image img{width:100%;height:100%;object-fit:contain;border:0;border-radius:0}
 .product-image.missing{color:#87938c;font-size:17px}
